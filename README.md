@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/wide-track?ref=github)
 
-![Wide Track template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20989-2f6c-71e8-bfed-c1aea5c4dc50/1796439705300.webp)
+![Wide Track](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20989-2f6c-71e8-bfed-c1aea5c4dc50/1796439705300.webp)
 
 [Download the sample PDF](wide-track.pdf)
 
