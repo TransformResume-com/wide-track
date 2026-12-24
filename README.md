@@ -17,6 +17,14 @@ A polished multi-page resume with a wide-tracked centred name, blue tracked-caps
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A polished multi-page resume with a wide-tracked centred name, blue tracked-caps section titles over blue rules and blue dot bullets.
+
+## Keywords
+
+Wide Track resume template, Wide Track resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
